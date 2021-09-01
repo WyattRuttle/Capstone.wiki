@@ -1,0 +1,8 @@
+# Wyatt Ruttle's Capstone Wiki
+## Process
+1. Topic Selection and Scope
+2. Technical Rigor
+3. Technical View of Deliverables
+4. Project Progress and Reporting
+5. Project Plan and Status Reporting
+
