@@ -1,4 +1,7 @@
 # Wyatt Ruttle's Capstone Wiki
+## Who Am I?
+* [LinkedIn](https://www.linkedin.com/in/wyattruttle/)
+* [Email](wyatt.ruttle@mymail.champlain.edu)
 ## Process
 1. Topic Selection and Scope
 2. Technical Rigor
