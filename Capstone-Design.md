@@ -1,3 +1,3 @@
 ## Capstone Topic Ideas
-### Secure Amazon CloudWatch Logs via Blockchain
-### Misconfiguration Scanner for AWS
+[[Secure Amazon CloudWatch Logs via Blockchain]]
+[[Misconfiguration Scanner for AWS]]
