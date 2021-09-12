@@ -6,3 +6,5 @@ When attackers breach an organization's system, they often remove all evidence o
 For this project an environment that will represent a small company will be created on AWS. To capture logs, Amazons CloudWatch will be used and then secured using blockchain. I plan to use AWS as it is a scalable, reliable, and extremely popular cloud computing platform. To secure the logs created by Amazon's CloudWatch, blockchain will be used to provide proof of log manipulation. 
 ## Topic Decomposition
 [[ Mind Map ]]
+## References
+[[References]]
