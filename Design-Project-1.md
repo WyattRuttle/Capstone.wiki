@@ -1,4 +1,4 @@
 ## Create Curriculum
 In this design project, I'm going to decide what topics will be discussed in each video. I will give a list of topics in order and a brief description of what each entails. To decide my topics and their content, I am going to look into what paid courses follow and compare them to the CIS AWS Foundations standard
 ## Objectives
-[Project 1](https://github.com/WyattRuttle/Capstone/milestone/1)
+[Project 1](https://github.com/WyattRuttle/Capstone/milestone/2)
