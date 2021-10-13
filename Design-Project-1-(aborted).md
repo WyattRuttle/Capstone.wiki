@@ -8,4 +8,4 @@ First I will need to create an AWS account for this project and then spin up my 
 ## Objectives
 [Project 1](https://github.com/WyattRuttle/Capstone/milestone/1)
 ##  Documentation
-[[Using a hyperledger]]
+[[Using Hyperledger]]
