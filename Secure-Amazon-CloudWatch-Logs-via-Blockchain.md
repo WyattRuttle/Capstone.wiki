@@ -7,6 +7,6 @@ For this project an environment that will represent a small company will be crea
 ## Topic Decomposition
 [[ Mind Map ]]
 ## Design Projects
-[[ Design Project 1]]
+[[ Design Project 1 (aborted)]]
 ## References
 [[References]]
