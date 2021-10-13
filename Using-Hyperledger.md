@@ -12,19 +12,19 @@ For this project I have chosen to use hyperledger fabric as the open source tool
 ## Test Network Controls
 * network.sh <Mode> [Flags]
 * Modes:
-      up - Bring up Fabric orderer and peer nodes. No channel is created
-      up createChannel - Bring up fabric network with one channel
-      createChannel - Create and join a channel after the network is created
-      deployCC - Deploy a chaincode to a channel (defaults to asset-transfer-basic)
-      down - Bring down the network
+      * up - Bring up Fabric orderer and peer nodes. No channel is created
+      * up createChannel - Bring up fabric network with one channel
+      * createChannel - Create and join a channel after the network is created
+      * deployCC - Deploy a chaincode to a channel (defaults to asset-transfer-basic)
+      * down - Bring down the network
 
-    Flags:
-    Used with network.sh up, network.sh createChannel:
-    -ca <use CAs> -  Use Certificate Authorities to generate network crypto material
-    -c <channel name> - Name of channel to create (defaults to "mychannel")
-    -s <dbtype> - Peer state database to deploy: goleveldb (default) or couchdb
-    -r <max retry> - CLI times out after certain number of attempts (defaults to 5)
-    -d <delay> - CLI delays for a certain number of seconds (defaults to 3)
-    -i <imagetag> - Docker image tag of Fabric to deploy (defaults to "latest")
-    -cai <ca_imagetag> - Docker image tag of Fabric CA to deploy (defaults to "latest")
-    -verbose - Verbose mode
+* Flags:
+    * Used with network.sh up, network.sh createChannel:
+    * -ca <use CAs> -  Use Certificate Authorities to generate network crypto material
+    * -c <channel name> - Name of channel to create (defaults to "mychannel")
+    * -s <dbtype> - Peer state database to deploy: goleveldb (default) or couchdb
+    * -r <max retry> - CLI times out after certain number of attempts (defaults to 5)
+    * -d <delay> - CLI delays for a certain number of seconds (defaults to 3)
+    * -i <imagetag> - Docker image tag of Fabric to deploy (defaults to "latest")
+    * -cai <ca_imagetag> - Docker image tag of Fabric CA to deploy (defaults to "latest")
+    * -verbose - Verbose mode
