@@ -1,5 +1,5 @@
 # Citations
-| First Header  | Second Header |
+| Number  | Citations |
 | ------------- | ------------- |
 | 1.  | https://docs.aws.amazon.com/securityhub/latest/userguide/securityhub-cis-controls.html|
 | | This is the documentation for CIS AWS Foundations Benchmark controls.  For each control, it shows the information required for AWS Config rule and the remediation steps.|
