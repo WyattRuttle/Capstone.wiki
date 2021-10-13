@@ -4,5 +4,5 @@ In this design project, I'm going to decide what topics will be discussed in eac
 To ensure the quality of these videos, I will also be looking into the cost of a camera, lighting, microphone, storage, and editing software. 
 ## Project Plan
 * Milestone and issues
-[Project 1](https://github.com/WyattRuttle/Capstone/milestone/2)
+ * [Project 1](https://github.com/WyattRuttle/Capstone/milestone/2)
 * Documentation
