@@ -11,6 +11,7 @@ For this project, I will research, write, and film an entire curriculum that tea
 * Detect and Respond to security incidents
 # Design Projects
 [[Design Project 1]]
+[[Design Project 2]]
 # References
 * [[Works Cited]]
 
