@@ -10,8 +10,8 @@ For this project, I will research, write, and film an entire curriculum that tea
 * Express the security implications of AWS in a professional and concise manner
 * Detect and Respond to security incidents
 # Design Projects
-[[Design Project 1]]
-[[Design Project 2]]
+* [[Design Project 1]]
+* [[Design Project 2]]
 # References
 * [[Works Cited]]
 
