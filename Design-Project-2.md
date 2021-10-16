@@ -1,2 +1,2 @@
 ## Begin writing scripts
-* Write scripts for the first two chapters of video tutorials
+For this design project, I will be researching and writing the outlines for the first three chapters of video tutorials. 
