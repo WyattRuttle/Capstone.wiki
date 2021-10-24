@@ -8,7 +8,8 @@ While cloud computing consumes a lot of energy and is overall bad for the enviro
 # Sources
 These two sources discuss the environmental impact of cloud computing. Both show research from numerous sources on energy use, digital waste, redundancy, safety, risks and benefits of cloud computing. Both of these articles show that cloud computing is bad for the environment, however, they each agree it is an improvement from local computing. Each source shows data from multiple sources that prove that pollution from cloud computing is far less than that of local computing when scaled. 
 
-Beardmore, A. (2020, October 12). Uncovering the Environmental Impact of Cloud Computing. Earth.Org. Retrieved October 20, 2021, from https://earth.org/environmental-impact-of-cloud-computing/.
-Chauhan, D. (2020, June 12). Cloud computing: Environmental Impacts and Sustainability. Earth5R. Retrieved October 20, 2021, from https://earth5r.org/environmental-benefits-cloud-computing/. 
+* Beardmore, A. (2020, October 12). Uncovering the Environmental Impact of Cloud Computing. Earth.Org. Retrieved October 20, 2021, from https://earth.org/environmental-impact-of-cloud-computing/.
+
+* Chauhan, D. (2020, June 12). Cloud computing: Environmental Impacts and Sustainability. Earth5R. Retrieved October 20, 2021, from https://earth5r.org/environmental-benefits-cloud-computing/. 
 
 
