@@ -12,6 +12,8 @@ For this project, I will research, write, and film an entire curriculum that tea
 # Design Projects
 * [[Design Project 1]]
 * [[Design Project 2]]
+# Concerns and Implications
+* [[Environmental Impact]]
 # References
 * [[Works Cited]]
 
