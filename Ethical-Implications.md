@@ -2,11 +2,11 @@
 A major ethical constraint of this project is that the information I am giving away for free must be objective, accurate, and accessible. If at any point in my tutorials I say an opinion or a lie, it could have a negative impact on the viewer. 
 Information is used to oppress and free others from oppression by changing the way we communicate and think. Information is the key ingredient in our process of decision-making. The more information we have, the more options we have for decisions we can make. To generate alternative ideas, one must have information to find possible solutions. To deduce this even further, information is power. If one can hoard and restrict the flow of information, they have the power to control other people's decision-making process. They can even inject false information to create a reality for other people that doesn't exist.
 If any of the information presented during the tutorials of this project is inaccurate, it could lead to the misconfiguration of the viewer’s cloud environment. A minor misconfiguration in a system connected to the internet has infinite potential for catastrophe. In a case study by Santa Clara University, Dr. Rewak, a Professor of Philosophy argues the heightened ethical implications of cybersecurity mistakes:
-  In this respect, then, cybersecurity has a broader ethical sweep than some of the stark examples of technical practice given earlier, such as the 
-  engineering of bridges. Unethical design choices in building bridges can destroy bodily integrity and health, and through such damage make it 
-  harder for people to flourish, but unethical choices in cybersecurity contexts can cause many more different kinds of harm. While cybersecurity 
-  failures could in certain scenarios cost me my life, as we noted in the Introduction, they could also leave my body physically intact but my 
-  reputation, savings, or liberty destroyed (Vallor 12)
+    In this respect, then, cybersecurity has a broader ethical sweep than some of the stark examples of technical practice given earlier, such as the 
+    engineering of bridges. Unethical design choices in building bridges can destroy bodily integrity and health, and through such damage make it 
+    harder for people to flourish, but unethical choices in cybersecurity contexts can cause many more different kinds of harm. While cybersecurity 
+    failures could in certain scenarios cost me my life, as we noted in the Introduction, they could also leave my body physically intact but my 
+    reputation, savings, or liberty destroyed (Vallor 12)
 ## Mitigation
 To avoid legal or ethical issues with this project, all information will be objective, free, and backed by other sources. To ensure that the lessons will be accessible to all, they will be posted to numerous free sites such as Youtube, Vimeo, and Github. In an effort to caution the listeners of the environmental and economical implications of AWS, they will be addressed in the introduction and description of the first tutorial.
 It is of utmost importance that the information covered in the tutorials of this project address the significance of cybersecurity and information security. If information security professionals are not attentive to their work and do not keep up to date with best practices their mishaps can result in major ethical consequences.
