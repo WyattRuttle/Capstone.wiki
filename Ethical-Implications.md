@@ -6,4 +6,8 @@ If any of the information presented during the tutorials of this project is inac
 ## Mitigation
 To avoid legal or ethical issues with this project, all information will be objective, free, and backed by other sources. To ensure that the lessons will be accessible to all, they will be posted to numerous free sites such as Youtube, Vimeo, and Github. In an effort to caution the listeners of the environmental and economical implications of AWS, they will be addressed in the introduction and description of the first tutorial.
 It is of utmost importance that the information covered in the tutorials of this project address the significance of cybersecurity and information security. If information security professionals are not attentive to their work and do not keep up to date with best practices their mishaps can result in major ethical consequences.
+## Sources
+These two sources discuss ethical implications of education and cyber security. The two sources agree that a minor misconfiguration in a system connected to the internet could create a major catastrophe. From this statement, it is fair to assume that incorrectly educating people about the steps to secure a cloud computing service could have major repercussions. 
+* Vallor, Shannon, and William J Rewak. An Introduction to Cybersecurity Ethics. Santa Clara University, https://www.scu.edu/media/ethics-center/technology-ethics/IntroToCybersecurityEthics.pdf.
+
 
