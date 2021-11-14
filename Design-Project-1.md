@@ -6,7 +6,7 @@ To ensure the quality of these videos, I will also be looking into the cost of a
 * Milestone and issues
   * [Project 1](https://github.com/WyattRuttle/Capstone/milestone/2)
 * Documentation
-  * Chapter Outline
+  * [[Chapter Outline]]
   * [[Equipment]]
 * [Concerns And Implications](https://github.com/WyattRuttle/Capstone/wiki/Video-Tutorials-for-Securing-AWS#concerns-and-implications)
 * [Works Cited](https://github.com/WyattRuttle/Capstone/wiki/Works-Cited)
