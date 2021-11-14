@@ -1,3 +1,5 @@
+## Create a lesson plan
+The lesson plan will be 5 chapters. Figure out what the chapters will be, write an overview of the chapter, and order the chapters. 
 ## Write scripts for first chapter of videos
 For this design project, I will be researching and writing the outlines for the first few chapters of video tutorials. 
 to do this, I will find multiple sources for proper AWS security documentation. 
