@@ -6,3 +6,4 @@ To ensure the quality of these videos, I will also be looking into the cost of a
 * Milestone and issues
   * [Project 1](https://github.com/WyattRuttle/Capstone/milestone/2)
 * Documentation
+* [Works Cited](https://github.com/WyattRuttle/Capstone/wiki/Works-Cited)
