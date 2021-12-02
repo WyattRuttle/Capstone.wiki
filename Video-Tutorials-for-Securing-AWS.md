@@ -15,6 +15,8 @@ For this project, I will research, write, and film an entire curriculum that tea
 # Concerns and Implications
 * [[Environmental Impact]]
 * [[Ethical Implications]]
+# Background and History
+
 # References
 * [[Works Cited]]
 
