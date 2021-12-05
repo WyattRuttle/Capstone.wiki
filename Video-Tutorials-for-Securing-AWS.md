@@ -18,8 +18,6 @@ For this project, I will research, write, and film an entire curriculum that tea
 # Background and History
 * [[History of Cloud Computing]]
 * [[Current State of the Topic]]
-# Dependencies
-[[Cost]]
 # References
 * [[Works Cited]]
 
