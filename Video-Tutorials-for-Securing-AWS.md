@@ -17,6 +17,7 @@ For this project, I will research, write, and film an entire curriculum that tea
 * [[Ethical Implications]]
 # Background and History
 * [[History of Cloud Computing]]
+* [[Current State of the Topic]]
 # References
 * [[Works Cited]]
 
