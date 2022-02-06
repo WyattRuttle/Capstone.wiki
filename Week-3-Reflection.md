@@ -1,0 +1,1 @@
+The third week of this project has been another weak of ironing out wrinkles in the plan. Filming and editing has been delayed while I learn the editing/recording process. I also am rewriting the scripts for the videos as they are not very engaging. I have purchased a microphone and will schedule a meeting to discuss getting money/credit for the AWS lab portion of this project. 
