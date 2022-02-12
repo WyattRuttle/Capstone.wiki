@@ -11,6 +11,7 @@ For this project, I will research, write, and film an entire curriculum that tea
 * Select the appropriate security controls for your cloud infrastructure
 * Express the security implications of AWS in a professional and concise manner
 * Detect and Respond to security incidents
+# [[Lesson Plan]]
 # Reflections
 * [[Week 2 Reflection]]
 * [[Week 3 Reflection]]
