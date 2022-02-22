@@ -1,0 +1,1 @@
+The fifth week of this project has been implementing the work that was completed during the planning process. At the moment, AWS labs have been created and videos are being recorded and edited. The project is about a week or two behind but it is going smooth. If I allocate more time next week, I should be all caught up.  
