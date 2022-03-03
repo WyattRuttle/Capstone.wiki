@@ -12,6 +12,7 @@ For this project, I will research, write, and film an entire curriculum that tea
 * Express the security implications of AWS in a professional and concise manner
 * Detect and Respond to security incidents
 # [[Lesson Plan]]
+# [Video Lesson 1: VPC](https://drive.google.com/file/d/1tkJjcQGAQbKLJOqiBVwAP1zJOTQIW06r/view?usp=sharing)
 # Reflections
 * [[Week 2 Reflection]]
 * [[Week 3 Reflection]]
