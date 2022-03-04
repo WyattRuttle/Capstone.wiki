@@ -1,4 +1,4 @@
-# What is a VPC
+#[What is a VPC](https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html)
 Amazon VPC or virtual private clouds is an isolated and secure virtual network within your AWS public cloud network. By default, your VPC is not accessible to the internet until traffic can pass through your AWS firewalls. A VPC is a popular method to create another layer of security to protect cloud resources. 
 
 When building a VPC, it is crucial that it is designed and implemented so that the architecture is secure and scalable. This is almost identical to creating, designing, and implementing a traditional network infrastructure. VPCs, like their physical counterparts, use firewalls, routers, and network segmentation to add security and fault tolerance. However, instead of physical routers and switches, the flow of traffic is defined within the software using virtual routers and firewalls. 
