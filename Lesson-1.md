@@ -40,7 +40,7 @@ A NAT gateway is used to connect an internal private subnet to services outside 
 
 Peering connections are used to route traffic between two VPCs. Once set up, the VPCs interact as if they are in the same network. The great thing about Peering Connections is that they can be set up across different regions and different Amazon Accounts. VPC Peering is free so it is a cost-effective and simple way to create redundancy or share resources between regions. The data is encrypted and sent within the AWS global backbone so it is inaccessible from the internet. This reduces threats and increases availability as it is safe from DDOS attacks. 
 
-# General Security
+# [General Security](https://docs.aws.amazon.com/vpc/latest/userguide/security.html)
 
 AWS VPC provides multiple features for securing your VPC and securing
 resources inside your VPC, such as security groups, network ACL, VPC
