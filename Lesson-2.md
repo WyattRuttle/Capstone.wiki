@@ -1,4 +1,4 @@
-[Data Security in AWS](https://aws.amazon.com/blogs/database/best-practices-for-securing-sensitive-data-in-aws-data-stores/ )
+# [Data Security in AWS](https://aws.amazon.com/blogs/database/best-practices-for-securing-sensitive-data-in-aws-data-stores/ )
 There are two primary ways to classify Data Security in AWS:
 Data at rest
 Data that is stored on a system in a digital form. Ex. Data hosted in the cloud or on a local hard drive. 
@@ -34,7 +34,7 @@ Users should use services instead of having direct access to instances. For inst
 Automate data at rest protection
  AWS Config Rules and AWS Security Hub can be leveraged to automatically verify that all data at rest is encrypted. They can also be leveraged to modify settings and systems to remediate non-compliance. 
 
-[Securing Data in Transit](https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/protecting-data-in-transit.html) 
+# [Securing Data in Transit](https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/protecting-data-in-transit.html) 
 Secure key and certificate management
 It is extremely important that encryption keys and certificates are stored in a secure manner and are rotated routinely. Luckily, AWS offers a service known as AWS Certificate Management or ACM. This service helps deploy, manage, and provision TLS certs. AWS Certificate Manager can also be used to automatically renew certificates.
 Enforce encryption in transit
