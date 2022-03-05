@@ -1,5 +1,5 @@
 # [Data Security in AWS](https://aws.amazon.com/blogs/database/best-practices-for-securing-sensitive-data-in-aws-data-stores/ )
-There are two primary ways to classify Data Security in AWS:
+## There are two primary ways to classify Data Security in AWS:
 ### Data at rest
 Data that is stored on a system in a digital form. Ex. Data hosted in the cloud or on a local hard drive. 
 ### Data in transit
