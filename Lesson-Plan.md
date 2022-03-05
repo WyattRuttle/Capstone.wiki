@@ -1,7 +1,7 @@
 # Lesson Plan
 ### [[Lesson 1]]
 The first lesson is all about virtual private cloud security. I will show hands-on how to create one and how to secure it. This lesson will show the listener the different connectivity options that are provided by AWS. We will also discuss how to create a hybrid cloud, public cloud, and of course a private cloud. 
-### Lesson 2
+### [[Lesson 2]]
 Lesson 2 is all about data security. We will discuss encrypting the data at rest and how to use AWS data storage services. 
 ### Lesson 3
 Lesson 3 is all about securing your serves through threat assesment and agent-based security checks. We will also be discussing virtual firewalls. 
