@@ -1,0 +1,1 @@
+Week 8 was a simple week. I am in the process of creating the slideshow, script, and lab for lesson 3. Nothing is complete but everything is in progress. I am also going to go back and rerecord all the videos (especially the labs) as I made a few errors in the first few. 
