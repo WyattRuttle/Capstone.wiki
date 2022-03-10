@@ -4,7 +4,7 @@ The first lesson is all about virtual private cloud security. I will show hands-
 ### [[Lesson 2]]
 Lesson 2 is all about data security. We will discuss encrypting the data at rest and how to use AWS data storage services. 
 ### Lesson 3
-Lesson 3 is all about securing your services through threat assesment and agent-based security checks. We will also be discussing virtual firewalls. 
+Lesson 3 is all about securing your servers through threat assesment and agent-based security checks. We will also be discussing virtual firewalls. 
 ### Lesson 4
 Lesson 4 is about securing AWS applications. Here the listener is introduced to ways to secure all their apps that are developed/deployed. The lister will learn about web application firewall and a few other services used by developers for security. 
 ### Lesson 5
