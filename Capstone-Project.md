@@ -14,7 +14,7 @@ For this project, I will research, write, and film an entire curriculum that tea
 # [[Lesson Plan]]
 # [Video Lesson 1: VPC](https://drive.google.com/file/d/1tkJjcQGAQbKLJOqiBVwAP1zJOTQIW06r/view?usp=sharing)
 # [Video Lesson 2: Data Security](https://drive.google.com/file/d/1p7HwnC5Gvw01kvZz8hOtV-I2Xxluz_Mk/view?usp=sharing)
-# [Video Lesson 3: Securing Servers](https://drive.google.com/file/d/16y-7LvkXEfQs4MYT4Bvh8buWTwg0HXFN/view?usp=sharing)
+# [Video Lesson 3: Securing Servers]()
 # Reflections
 * [[Week 2 Reflection]]
 * [[Week 3 Reflection]]
