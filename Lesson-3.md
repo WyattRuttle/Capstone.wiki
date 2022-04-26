@@ -7,7 +7,7 @@ However, before we get into the exact definition of an EC2 Instance I would like
 Before we get too specific, now is a good time to discuss the AWS Shared Responsibility Model. So what is the Shared Responsibility model you ask? Well here is a perfect diagram. In short, AWS is only responsible for software and hardware, while customers are responsible for access management, configuration, data transfer, etc.
 
 * Audit logs: 
-> Ensure that all changes to the server are logged and audited. Use AWS logging and auditing features, such as AWS CloudTrail and VPC flow logs, for logging all API requests and AWS VPC network traffic, respectively. 
+>  Be sure that you are using the AWS logging and auditing features to log all API requests and AWS VPC traffic.
 
 * Network access: 
 > AWS provides three options to secure network access for your EC2 instances, security groups, network access control lists, and route tables. An Elastic Network Interface (ENI) connected to your instance provides network connectivity to an AWS VPC. Configure security group rules to allow minimum traffic for your instance. For example, if your EC2 instance is a web server, allow only HTTP and HTTPS traffic. Use network access control lists as a second layer of defense, as these are stateless and needs more maintenance. Use them to deny traffic from unwanted sources. Configure route tables for the subnet in your VPC to ensure that instance-specific conditions are met by distinct route tables. For example, create a route table for internet access and associate it with all subnets that require access to the internet. 
