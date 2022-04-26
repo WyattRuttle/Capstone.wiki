@@ -15,7 +15,7 @@ For this project, I will research, write, and film an entire curriculum that tea
 # [Video Lesson 1: VPC](https://drive.google.com/file/d/1tkJjcQGAQbKLJOqiBVwAP1zJOTQIW06r/view?usp=sharing)
 # [Video Lesson 2: Data Security](https://drive.google.com/file/d/1p7HwnC5Gvw01kvZz8hOtV-I2Xxluz_Mk/view?usp=sharing)
 # [Video Lesson 3: Securing Servers](https://drive.google.com/file/d/1yJjjjXDZT4_rF9_8hsILUiia2_pRlFIz/view?usp=sharing)
-# [Video Lesson 4: Application Security]()
+# [Video Lesson 4: Application Security](https://drive.google.com/file/d/1p8VFFcdDztRnE4tn3BTz7B8nSG-5E9O3/view?usp=sharing)
 # [Video Lesson 5: General Best Practices and Review]()
 # Reflections
 * [[Week 2 Reflection]]
