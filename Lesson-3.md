@@ -14,7 +14,7 @@ Before we get too specific, now is a good time to discuss the AWS Shared Respons
 * AWS API access from EC2 instances: 
 > Quite often, applications running on EC2 instances would need to access multiple AWS services programmatically by making API calls.
 * Data encryption: 
-> Any data that is either stored on or transmitted through an EC2 instance should be encrypted. Use Elastic Block Storage (EBS) volumes to encrypt your data at rest through the AWS Key Management Service (KMS). To secure data in transit through encryption, use Transport Layer Security (TLS) or IPsec encryption protocols. Ensure that all connections to your EC2 instances are encrypted by configuring outbound rules for security groups.
+> Any data that is either stored on or transmitted through an EC2 instance should be encrypted. To secure data in transit through encryption, use Transport Layer Security (TLS) or IPsec encryption protocols. Ensure that all connections to your EC2 instances are encrypted by configuring outbound rules for security groups.
 
 # [Best Practices](https://towardsdatascience.com/best-practices-for-securing-aws-ec2-instances-4bd656e22462)
 
