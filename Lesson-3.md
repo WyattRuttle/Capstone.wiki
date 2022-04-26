@@ -1,19 +1,9 @@
-Lesson 3. Securing Servers in AWS
-
-In this lesson, we will be discussing the various features and services AWS provides to secure your servers. For the most part, we will be discussing EC2 instances and the best practices to follow for securing your EC2 instances. 
-
-Since this chapter mainly focuses on EC2 instances, now is probably a good time to tell you what an EC2 instance even is, and why it is so popular in AWS environments
-
 # [What is EC2?](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
 
 EC2, or elastic cloud compute is a IaaS (infrastructure as a service) that AWS offers. EC2s provide scalable computing capacity and allow for users to deploy environments without needing to invest in hardware. EC2s are used in many different cases such as web applications, installing various software, running databases, file storage, etc. 
 
-However, before we get into the exact definition of an EC2 Instance I would like to clear some things up. An EC2 instance is basically just another way of saying a virtual machine in the cloud. An instance is a VM that you have root privileges on. Its hosted on a partitioned server in an AWS data center. An instance is just another way of saying a virtual computing environment. 
-
-https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html 
-
-Since most AWS environments consist of at least one EC2, it is important that we dive deep into the specifics of EC2 security. 
-
+However, before we get into the exact definition of an EC2 Instance I would like to clear some things up. An EC2 instance is basically just another way of saying a virtual machine in the cloud. An instance is a VM that you have root privileges on. Its hosted on a partitioned server in an AWS data center. An instance is just another way of saying a virtual computing environment.  
+# [AWS Shared Responsibility Model](https://aws.amazon.com/compliance/shared-responsibility-model/)
 Before we get too specific, now is a good time to discuss the AWS Shared Responsibility Model. So what is the Shared Responsibility model you ask? Well here is a perfect diagram. In short, AWS is only responsible for software and hardware, while customers are responsible for access management, configuration, data transfer, etc. 
 So how does this relate to EC2 security? This means when we are setting up our EC2 instances we need to follow best practices. 
 
