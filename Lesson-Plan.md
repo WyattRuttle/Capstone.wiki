@@ -8,5 +8,5 @@ Lesson 3 is all about securing your servers through threat assesment and agent-b
 ### [[Lesson 4]]
 Lesson 4 is about securing AWS applications. Here the listener is introduced to ways to secure all their apps that are developed/deployed. The lister will learn about web application firewall and a few other services used by developers for security. 
 ### Lesson 5
-"AWS security best practices" will walk the listener through an overvie2w of best practice for securing all resources on AWS. This will be concise and not too specific.
+"AWS security best practices" will walk the listener through an overview of best practice for securing all resources on AWS. This will be concise and not too specific.
 
