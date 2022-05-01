@@ -2,7 +2,7 @@
 
 The security of the applications that are being used within your AWS environment is often overlooked. It is crucial that you make sure the applications running in your AWS environment are secure from SQL injections, DDOS, intrusions, and other threats. All of the requests applications make to services within your AWS environment and outside of your environment need to be recognized and authorized. 
 
-# Web Application Firewall
+#[Web Application Firewall](https://aws.amazon.com/waf/)
 The first service we will be talking about is Web Application Firewall or WAF. 
 WAF is an AWS service that helps you take control of how traffic reaches the applications in your AWS environment. WAF allows you to create security rules and access control lists to help mitigate threats. Custom security rules can control traffic so that common attack patterns such as SQL injection or cross-site scripting will be blocked. 
 ### [WAF vs Network Firewall](https://www.fortinet.com/resources/cyberglossary/waf-vs-firewall)
