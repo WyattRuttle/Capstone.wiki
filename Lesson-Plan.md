@@ -7,6 +7,6 @@ Lesson 2 is all about data security. We will discuss encrypting the data at rest
 Lesson 3 is all about securing your servers through threat assessment and agent-based security checks. We will also be discussing virtual firewalls. 
 ### [[Lesson 4]]
 Lesson 4 is about securing AWS applications. Here the listener is introduced to ways to secure all their apps that are developed/deployed. The listener will learn about web application firewalls and a few other services used by developers for security. 
-### Lesson 5
+### [[Lesson 5]]
 "AWS security best practices" will walk the listener through an overview of best practices for securing all resources on AWS. This will be a concise review of the topics covered. 
 
