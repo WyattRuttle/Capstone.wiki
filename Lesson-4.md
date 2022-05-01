@@ -10,10 +10,9 @@ Okay so you might be asking yourself, what’s the difference between a web appl
 
 WAFS are later down the pipeline and they protect against SQL injection, URL attacks, Ajax, and more. A WAF targets web application protocols like HTTP and HTTPS. So, an example of a layer 7 attack would be a SQL injection that is hidden in a web request. A properly configured WAF uses match conditions that will filter out traffic that does not match your conditions. For example, a match condition to stop SQL injections could only allow alphanumeric characters and specific special characters. 
 
-Okay so how do we set up our web application firewall in AWS?
-I'm going to try to keep this short with 6 steps. 
+### Steps to set up WAF
 
-Step one you should already have an AWS account with an IAM user. If you don't, go to the following link: https://docs.aws.amazon.com/waf/latest/developerguide/setting-up-waf.html. 
+1. [Step one](https://docs.aws.amazon.com/waf/latest/developerguide/setting-up-waf.html.) you should already have an AWS account with an IAM user.  
 
 For the first step you need to have an IAM user with administrative privileges. The IAM you set up needs to be able to edit the WAF configuration. Technically, you could just use the root credentials of your AWS account and skip this step, however I’d recommend setting up an IAM that can then edit your WAF. This falls back into previous lesions where we discuss least privilege and access management. 
 
