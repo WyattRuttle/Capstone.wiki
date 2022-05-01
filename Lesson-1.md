@@ -4,7 +4,6 @@ Amazon VPC or virtual private clouds is an isolated and secure virtual network w
 
 When building a VPC, it is crucial that it is designed and implemented so that the architecture is secure and scalable. This is almost identical to creating, designing, and implementing a traditional network infrastructure. VPCs, like their physical counterparts, use firewalls, routers, and network segmentation to add security and fault tolerance. However, instead of physical routers and switches, the flow of traffic is defined within the software using virtual routers and firewalls. 
 
-
 # COMPONENTS OF A VPC:
 * Subnets
 * Elastic network interfaces
