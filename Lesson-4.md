@@ -12,9 +12,7 @@ WAFS are later down the pipeline and they protect against SQL injection, URL att
 
 ### Steps to set up WAF
 
-1. [Step one](https://docs.aws.amazon.com/waf/latest/developerguide/setting-up-waf.html.) you should already have an AWS account with an IAM user.  
-
-For the first step you need to have an IAM user with administrative privileges. The IAM you set up needs to be able to edit the WAF configuration. Technically, you could just use the root credentials of your AWS account and skip this step, however I’d recommend setting up an IAM that can then edit your WAF. This falls back into previous lesions where we discuss least privilege and access management. 
+1. [Step one](https://docs.aws.amazon.com/waf/latest/developerguide/setting-up-waf.html.) you should already have an AWS account with an IAM user. For the first step you need to have an IAM user with administrative privileges. The IAM you set up needs to be able to edit the WAF configuration. Technically, you could just use the root credentials of your AWS account and skip this step, however I’d recommend setting up an IAM that can then edit your WAF. This falls back into previous lesions where we discuss least privilege and access management. 
 
 2. The second step is to create a Web ACL for your WAF. An ACL as you know is an access control list. An ACL will give you complete control over the HTTP and HTTPS requests sent to your applications. You can block anything from IPs, Countries, request sizes, string matches (or regular expressions), and detect against SQL or XSS. 
 
