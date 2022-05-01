@@ -25,12 +25,12 @@ WAFS are later down the pipeline and they protect against SQL injection, URL att
 6. The sixth step isn’t a necessary one in terms of security but it will help you keep the cost down of your AWS environment. The sixth step is to clean up! It's important that you delete all unnecessary rules and associated resources. If you have an additional web acl page make sure to delete it, or you will be charged without gaining additional security. 
 
 
-# Amazon Cognito
+# [Amazon Cognito](https://aws.amazon.com/cognito/)
 If the AWS environment you are creating consists of a web or mobile app, you can use Amazon Cognito to handle the sign in and authentication process. Amazon Cognito works with social logins such as Apple, Amazon, Facebook, Google, LinkedIn and many more. It only takes a few minutes to sign up and AWS takes care of security, authorization, and synchronization. The best part is the first 50,000 active users are managed for free by AWS Cognito. 
 
 Another benefit of Cognito is since it is a direct Amazon product, it seamlessly integrates with CloudWatch and CloudTrail so any developer can monitor the metrics and log all activities with the API. 
 
-# Amazon API Gateway.
+# [Amazon API Gateway](https://aws.amazon.com/api-gateway/)
 If you are developing an application, it is unlikely you won’t be making any API calls. Amazon’s API Gateway is another fully managed service that AWS provides. AWS API Gateway is used to manage and authenticate concurrent API calls. So, If your application, IOT device, dashboard, or other project needs to make API calls to your AWS database or web app, Amazons API Gateway will handle the security. The API Gateway takes care of all the work by accepting and processing up to hundreds of thousands of API calls at once. A great thing about API Gateway is the first 1 million API calls are free.
 
 
